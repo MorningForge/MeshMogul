@@ -22,3 +22,5 @@ h1,h2,h3{overflow-wrap:anywhere}
 @media(max-width:1100px){.site-header nav{order:3;flex-basis:100%;justify-content:flex-start;margin-left:0}.header-cta{margin-left:auto}}
 @media(max-width:760px){.site-header{gap:16px 10px}.header-cta{font-size:.72rem;padding:9px 10px}.header-cta span{margin-left:6px}.site-header nav{gap:16px}.release-section{grid-template-columns:1fr;gap:24px;padding:40px 0}.license-text{padding:16px;font-size:.75rem}}
 @media(max-width:380px){.header-cta{width:100%;margin-left:0;order:4}.site-header nav{order:3}}
+
+.hero-release-preview-title{color:var(--teal);font-size:clamp(1.05rem,2.3vw,1.35rem);font-weight:800;line-height:1.25;margin:0 0 8px}
